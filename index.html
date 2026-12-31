@@ -5,8 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>gobo.ws – Norrköping, Sweden</title>
 
-  <link rel="icon" href="favicon.ico" sizes="any">
-
   <meta name="description" content="gobo.ws creates interactive light installations and custom technical solutions for DMX-based environments.">
   <meta name="author" content="Johan Nilsson">
   <meta name="theme-color" content="#0e0d0e">
@@ -15,6 +13,7 @@
   <meta property="og:description" content="Interactive light installations and custom DMX integrations by gobo.ws.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://gobo.ws/">
+  <meta property="og:image" content="https://gobo.ws/gfx/Show_Me_Colours_Vinterljus_2025.jpg">
 
   <link rel="canonical" href="https://gobo.ws/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2016%2016'%3E%3Ccircle%20cx='8'%20cy='8'%20r='7'%20fill='%23ff5a3c'/%3E%3C/svg%3E">
@@ -139,9 +138,9 @@
     .lead {
       font-size: 1.3rem;
       font-weight: 500;
-      line-height: 1.5;
+      line-height: 1.7;
       letter-spacing: 0;
-      margin: 0 0 1.6em;
+      margin: 0 0 1.5em;
       color: #ece9ee;
     }
 
@@ -236,6 +235,8 @@
     }
 
     footer {
+      position: relative;
+      z-index: 11;
       flex-shrink: 0;
       background-color: #151415;
       color: var(--muted);
@@ -273,7 +274,7 @@
 
     @media (max-width: 600px) {
       .logo-wrap { width: 150px; margin-bottom: 48px; }
-      .lead { font-size: 1.15rem; margin-bottom: 2em; }
+      .lead { font-size: 1.15rem; margin-bottom: 1.8em; }
       .intro-text p { margin-bottom: 1.8em; }
       .intro-text li { margin-bottom: 24px; }
     }
@@ -297,10 +298,10 @@
 
     <div class="intro-text">
 
-      <p class="lead">
+      <h1 class="lead">
         <span>Started with a light organ and PAR38 lamps in homemade plywood boxes in the 90s.</span>
         <span>Now I build interactive light installations using sensors, APIs and code.</span>
-      </p>
+      </h1>
 
       <p>
         Based in Norrköping, Sweden. I build <strong>custom DMX integrations</strong>, <strong>Node-RED flows</strong> and interactive systems that respond to data, people and their surroundings.

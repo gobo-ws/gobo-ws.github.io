@@ -342,7 +342,7 @@
 
   <footer>
 
-    <span>&copy; 2026 gobo.ws</span>
+    <span>&copy; 2002–<span id="year">2027</span> gobo.ws</span>
     <span>Johan Nilsson</span>
     <a href="mailto:jn@gobo.ws">jn@gobo.ws</a>
     <span>Registered for F‑tax</span>
@@ -389,6 +389,8 @@
       dialog.close();
     }
   });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
 
   const root = document.documentElement;
   const dot = document.getElementById('dot');
